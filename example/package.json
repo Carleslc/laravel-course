@@ -21,7 +21,7 @@
         "sass-loader": "^12.6.0",
         "vue": "^2.5.17",
         "vue-template-compiler": "^2.6.10",
-        "vue-loader": "^15.11.1",
+        "vue-loader": "^17.4.2",
         "postcss": "^8.4.31",
         "webpack": "~5.105.0"
     }
